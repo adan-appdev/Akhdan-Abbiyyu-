@@ -1,4 +1,10 @@
-export type Achievement = { image: "/images/certificates/img12.jpg"; "LPKBB MASFEST": string; issuer: string; year: string; description: string };
+export type Achievement = { 
+    image: "akhdan-portfolio/public/images/certificates/img12.jpg";
+    title: "LKBB MASFEST"; 
+    issuer: "AAAAAAA"; 
+    year: 2025; 
+    description: "AAAAAAAAAA";
+};
 
 /**
  * Taruh foto sertifikat asli di public/images/certificates/, lalu tambahkan:
