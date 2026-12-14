@@ -1,13 +1,22 @@
-export type Achievement = { 
-    image: "akhdan-portfolio/public/images/certificates/img12.jpg";
-    title: "LKBB MASFEST"; 
-    issuer: "AAAAAAA"; 
-    year: 2025; 
-    description: "AAAAAAAAAA";
+
+export type Achievement = {
+  image: string;
+  title: string;
+  issuer: string;
+  year: number;
+  description: string;
 };
 
 /**
- * Taruh foto sertifikat asli di public/images/certificates/, lalu tambahkan:
- * { image: "/images/certificates/nama-file.jpg", title: "", issuer: "", year: "", description: "" }
+ * Taruh foto sertifikat asli di public/images/certificates/,
+ * lalu tambahkan data sertifikat di bawah ini.
  */
-export const achievements: Achievement[] = [];
+export const achievements: Achievement[] = [
+  {
+    image: "/images/certificates/img12.jpg",
+    title: "LKBB MASFEST",
+    issuer: "AAAAAAA",
+    year: 2025,
+    description: "AAAAAAAAAA",
+  },
+];
